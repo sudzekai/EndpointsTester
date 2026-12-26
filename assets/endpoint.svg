@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- License: CC Attribution. Made by Shannon E. Thomas: https://dribbble.com/shannonethomas -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+	<path d="M 2 2
+             v 26
+             a 2 2 0 0 0 2 2
+             h 24
+             a 2 2 0 0 0 2 -2
+             v -6
+             h -20
+             v -12
+             Z" fill="#173e76"/>
+
+	<path d="M 6.5 2
+             h 21.5
+             a 2 2 0 0 1 2 2
+             v 6
+             h -8
+             h -7.5
+             Z" fill="#2c7ae8"/>
+
+	<path d="M 24.5 18.5
+             h -10
+             v -5
+             h 13.3
+    Z" fill="#2c7ae8"/>
+</svg>
